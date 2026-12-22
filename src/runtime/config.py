@@ -39,42 +39,11 @@ MODEL_PROVIDERS: list[dict] = [
         "base_url_env": "DASHSCOPE_BASE_URL",
         "default_base_url": "https://api-inference.modelscope.cn/v1/",
         "models": [
-            "deepseek-ai/DeepSeek-V4-Pro-0813",
-            "deepseek-ai/DeepSeek-V4.1-Flash",
+            "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         ],
-    },
-    {
-        "name": "deepseek",
-        "api_key_env": "DEEPSEEK_API_KEY",
-        "base_url_env": "DEEPSEEK_BASE_URL",
-        "default_base_url": "https://api.deepseek.com/v1",
-        "models": [
-            "deepseek-v4-flash",
-        ],
-    },
-    {
-        "name": "gemini",
-        "api_key_env": "GEMINI_API_KEY",
-        "base_url_env": "GEMINI_BASE_URL",
-        "default_base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-        "models": [
-            "gemini-2.5-flash",
-            "gemini-3-flash-preview",
-        ],
-    },
-    {
-        "name": "custom_1",
-        "api_key_env": "CUSTOM_PROVIDER_1_API_KEY",
-        "default_base_url": "",
-        "models": [],
-    },
-    {
-        "name": "custom_2",
-        "api_key_env": "CUSTOM_PROVIDER_2_API_KEY",
-        "default_base_url": "",
-        "models": [],
     },
 ]
+
 
 
 def resolve_model_providers() -> list[dict]:
